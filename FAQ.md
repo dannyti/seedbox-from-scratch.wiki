@@ -1,0 +1,19 @@
+###All torrents paused after transferring from another seedbox
+First try to STOP torrent and then START torrent and also try to force recheck.
+If it doesn't work for you, remove all the torrents from the client (keeping the data), and import them all via ruTorrent 10 at a time.
+
+###How do I change theme from Oblivion to any other one?
+Disable Oblivion on ruTorrent plugins tab and then use settings to change your theme.
+
+###My FTP client is giving me the error "530 Non-anonymous sessions must use encryption", what should I do?
+Enable TLS/SSL in your FTP client.
+
+###I have 60GB missing from my Kimsufi 2GS / I have 80GB missing from my Kimsufi 2G
+If you execute a "sudo fdisk -l" on your 2GS box you'll see that there is only 477618176 bytes = 455GB. Look: http://puu.sh/1LZ2V.
+
+When a company says that you have a 500GB HD actually you have a smaller one, because their calculation is 500 x 1000 x 1000 = 476GB and not 500 x 1024 x 1024 = 500GB.
+
+You drive does not have 500GB, actually its 476GB (500000/1024/1024) and you have 10GB on the root (/) partition and some used in /home, according to drauka, that enlighted this for me on IRC, "you should also try reducing the system reserved block % that should get you back some space". And you also can try to partition it yourself, you can claim around 4GB from / that, but you would have to move your /var to /home so you don't get a disk full shortly.
+
+###How do I show quotas correctly?
+Edit file /var/www/rutorrent/conf/users/<username>/config.php and set $topDirectory to /, also check if $homeDirectory is pointing to the right place
