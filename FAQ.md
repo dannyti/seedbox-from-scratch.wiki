@@ -1,29 +1,43 @@
-###All torrents paused after transferring from another seedbox
+### 1. All torrents paused after transferring from another seedbox
 First try to STOP torrent and then START torrent and also try to force recheck.
 If it doesn't work for you, remove all the torrents from the client (keeping the data), and import them all via ruTorrent 10 at a time.
 
-###How do I change theme from Oblivion to any other one?
+### 2. How do I change theme from Oblivion to any other one?
 Disable Oblivion on ruTorrent plugins tab and then use settings to change your theme.
 
-###My FTP client is giving me the error "530 Non-anonymous sessions must use encryption", what should I do?
+### 3. My FTP client is giving me the error "530 Non-anonymous sessions must use encryption", what should I do?
 Enable TLS/SSL in your FTP client.
 
-###I have 60GB missing from my Kimsufi 2GS / I have 80GB missing from my Kimsufi 2G
+### 4. I have 60GB missing from my Kimsufi 2GS / I have 80GB missing from my Kimsufi 2G
 If you execute a "sudo fdisk -l" on your 2GS box you'll see that there is only 477618176 bytes = 455GB. Look: http://puu.sh/1LZ2V.
 
 When a company says that you have a 500GB HD actually you have a smaller one, because their calculation is 500 x 1000 x 1000 = 476GB and not 500 x 1024 x 1024 = 500GB.
 
 You drive does not have 500GB, actually its 476GB (500000/1024/1024) and you have 10GB on the root (/) partition and some used in /home, according to drauka, that enlighted this for me on IRC, "you should also try reducing the system reserved block % that should get you back some space". And you also can try to partition it yourself, you can claim around 4GB from / that, but you would have to move your /var to /home so you don't get a disk full shortly.
 
-###How do I show quotas correctly?
+### 5. How do I show quotas correctly?
 Edit file /var/www/rutorrent/conf/users/<username>/config.php and set $topDirectory to /, also check if $homeDirectory is pointing to the right place
 
-###How do I use my Server as a VPN Server?
+### 6. How do I use my Server as a VPN Server?
 1.  Download and install an [OpenVPN Client](https://openvpn.net/index.php?option=com_content&id=357) 
-2.  Download VPN configuration files from your server (http://<server ip address>/rutorrent/vpn.zip
+2.  Download VPN client configuration files from your server (http://<server ip address>/rutorrent/vpn.zip
 3.  Open your VPN client and create a new connection using configuration files
 
-###How do I upgrade or downgrade my rTorrent?
+### 7. VPN is not working, is there something I can do?
+1.  Check if all needed files are present in your vpn.zip:
+ca.crt
+ca.key
+client1.crt
+client1.csr
+client1.key
+<server name or ip>.ovpn
+2.  If they are not, reinstall OpenVPN, and follow all steps carefully, executing:
+````
+installOpenVPN
+````
+3.  Download VPN client files again and check if all files are present.
+
+### 8. How do I upgrade or downgrade my rTorrent?
 Use the internal command **installRTorrent <rTorrent version>**.
 ````
 installRTorrent 0.9.2
@@ -31,5 +45,4 @@ installRTorrent 0.9.2
 ````
 installRTorrent 0.9.3
 ````
-
 
