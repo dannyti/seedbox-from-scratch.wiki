@@ -20,7 +20,7 @@ Edit file /var/www/rutorrent/conf/users/<username>/config.php and set $topDirect
 
 ### 6. How do I use my Server as a VPN Server?
 1.  Download and install an [OpenVPN Client](https://openvpn.net/index.php?option=com_content&id=357) 
-2.  Download VPN client configuration files from your server (http://<server ip address>/rutorrent/vpn.zip
+2.  Download VPN client configuration files from your server ````(http://<server ip address>/rutorrent/vpn.zip)````
 3.  Open your VPN client and create a new connection using configuration files
 
 ### 7. VPN is not working, is there something I can do?
@@ -45,4 +45,3 @@ installRTorrent 0.9.2
 ````
 installRTorrent 0.9.3
 ````
-
