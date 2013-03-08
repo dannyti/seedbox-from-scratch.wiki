@@ -22,3 +22,14 @@ Edit file /var/www/rutorrent/conf/users/<username>/config.php and set $topDirect
 1.  Download and install an [OpenVPN Client](https://openvpn.net/index.php?option=com_content&id=357) 
 2.  Download VPN configuration files from your server (http://<server ip address>/rutorrent/vpn.zip
 3.  Open your VPN client and create a new connection using configuration files
+
+###How do I upgrade or downgrade my rTorrent?
+Use the internal command **installRTorrent <rTorrent version>**.
+````
+installRTorrent 0.9.2
+````
+````
+installRTorrent 0.9.3
+````
+
+
