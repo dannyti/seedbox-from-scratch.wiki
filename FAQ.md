@@ -15,8 +15,8 @@ When a company says that you have a 500GB HD actually you have a smaller one, be
 
 You drive does not have 500GB, actually its 476GB (500000/1024/1024) and you have 10GB on the root (/) partition and some used in /home, according to drauka, that enlighted this for me on IRC, "you should also try reducing the system reserved block % that should get you back some space". And you also can try to partition it yourself, you can claim around 4GB from / that, but you would have to move your /var to /home so you don't get a disk full shortly.
 
-### 5. How do I show quotas correctly?
-Edit file /var/www/rutorrent/conf/users/<username>/config.php and set $topDirectory to /, also check if $homeDirectory is pointing to the right place
+### 5. How do I make ruTorrent show quotas correctly when they are not?
+You might have different partitioning system. Edit file /var/www/rutorrent/conf/users/<username>/config.php and set $topDirectory to /, also check if $homeDirectory is pointing to the the user home dir.
 
 ### 6. How do I use my Server as a VPN Server?
 1.  Download and install an [OpenVPN Client](https://openvpn.net/index.php?option=com_content&id=357) 
