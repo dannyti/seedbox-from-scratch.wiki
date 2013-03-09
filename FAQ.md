@@ -6,7 +6,7 @@ If it doesn't work for you, remove all the torrents from the client (keeping the
 Disable Oblivion on ruTorrent plugins tab and then use settings to change your theme.
 
 ### 3. My FTP client is giving me the error "530 Non-anonymous sessions must use encryption", what should I do?
-Enable TLS/SSL in your FTP client.
+The FTP server installed by this script is configured to encrypt your transfered files. Enable SSL (Auth TLS explicit) in your FTP client.
 
 ### 4. I have 60GB missing from my Kimsufi 2GS / I have 80GB missing from my Kimsufi 2G
 If you execute a "sudo fdisk -l" on your 2GS box you'll see that there is only 477618176 bytes = 455GB. Look: http://puu.sh/1LZ2V.
