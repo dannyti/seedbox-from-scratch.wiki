@@ -43,3 +43,27 @@ Use the internal command `installRTorrent <rTorrent version>`. Examples:
 installRTorrent 0.9.2
 installRTorrent 0.9.3
 ```
+
+### 9. How do I remove password protection from apache document root (/var/www/)?
+Open file /etc/apache2/sites-available/default and change from 
+```
+  <Directory />
+    Options FollowSymLinks
+    AllowOverride All
+    AuthType Digest
+    AuthName "documentroot"
+    AuthDigestProvider file
+    AuthUserFile /etc/apache2/htpasswd
+    Require user <username>
+  </Directory>
+```
+To 
+```
+  <Directory />
+    Options FollowSymLinks
+    AllowOverride All
+    Require user <username>
+  </Directory>
+```
+
+You wich basically removes all Auth lines from it. Note that you'll have to do this change twice in the same file, in sections `<VirtualHost *:80>` and `<VirtualHost *:443>`.
