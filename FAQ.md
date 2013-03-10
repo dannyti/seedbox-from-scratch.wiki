@@ -67,3 +67,6 @@ To
 ```
 
 You wich basically removes all Auth lines from it. Note that you'll have to do this change twice in the same file, in sections `<VirtualHost *:80>` and `<VirtualHost *:443>`.
+
+### 10. How do I update SABnzbd?
+SABnzbd is not installed from a package. I had a lot of problems with the "package" version of it, so I decided to install from sources. Check the installation script file `/etc/seedbox-from-scratch/installSABnzbd` and use it to install a newer version.
