@@ -1,3 +1,4 @@
+### 12. Do I loose root access to the box after running this script?
 ### 1. All torrents paused after transferring from another seedbox
 First try to STOP torrent and then START torrent and also try to force recheck.
 If it doesn't work for you, remove all the torrents from the client (keeping the data), and import them all via ruTorrent 10 at a time.
@@ -77,7 +78,12 @@ Yes, you must.
 
 This script is intended to be run on a **new installed system** and, assuming that you really are on a new system, there is no other user than root. If you are logged with a different user, at least an user creation command was executed in your system and you should check what else was or this script might not work and you might even loose access to your box.
 
-### 12. Do I loose root access to the box after running this script?
+### 12. When script asks me for a username can I type root?
+No, you can't.
+
+Script will create this user it asks for and you already have a root user, so things will break in the process. Also, root is not a normal user, you shouldn't being using it for common tasks, don't do that.
+
+### 13. Do I loose root access to the box after running this script?
 Yes and No.
 
 You will not be able to SSH to your box using root account, but you can SSH to your box using your newly created user and then, to become root, run:
@@ -88,7 +94,7 @@ sudo su -
 
 This is a security mesure and I will not change that.
 
-### 13. I don't care about security, so how do I reenable root SSH access to the box after running this script?
+### 14. I don't care about security, so how do I reenable root SSH access to the box after running this script?
 
 Edit sshd_config file:
 ```
@@ -105,4 +111,3 @@ To
 ```
 PermitRootLogin yes
 ```
-
