@@ -1,4 +1,3 @@
-### 12. Do I loose root access to the box after running this script?
 ### 1. All torrents paused after transferring from another seedbox
 First try to STOP torrent and then START torrent and also try to force recheck.
 If it doesn't work for you, remove all the torrents from the client (keeping the data), and import them all via ruTorrent 10 at a time.
