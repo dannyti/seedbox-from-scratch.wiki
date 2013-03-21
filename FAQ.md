@@ -112,7 +112,21 @@ PermitRootLogin yes
 ```
 
 ### 15. Can I upgrade packages on my new box?
-
 Every time you hit "apt-get upgrade" or do a Webmin upgrade on this box you're risking breaking the hell out of it. Sabnzbd just looks like being installed using apt-get, but it is not, to make it work automatically it was installed manually. vsftpd has serious issues in its newer version, so I'm using an old one, installed from an old Ubuntu package. 
 
 So the answer is yes, you can, but you **shouldn't**, unless you have enough Linux knowlegde to fix all the problems it may cause.
+
+### 16. How do I change my passwords?
+Use `changePassword` at the SSH command line. It will change only your apache (ruTorrent) password, if you also need to change your Linux password, use your Linux `passwd` command. 
+
+To use it, you'll need to provide those 3 arguments:
+
+* username
+* password
+* realm (wich, if you have made no changes to apache, is rutorrent or documentroot)
+
+Example:
+
+```
+changePassword lefteris mypassw0rd rutorrent
+```
