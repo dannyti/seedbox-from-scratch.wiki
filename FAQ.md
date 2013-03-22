@@ -117,7 +117,7 @@ Every time you hit "apt-get upgrade" or do a Webmin upgrade on this box you're r
 So the answer is yes, you can, but you **shouldn't**, unless you have enough Linux knowlegde to fix all the problems it may cause.
 
 ### 16. How do I change my passwords?
-Use `changePassword` at the SSH command line. It will change only your apache (ruTorrent) password, if you also need to change your Linux password, use your Linux `passwd` command. 
+Use `changeUserPassword` at the SSH command line. It will change only your apache (ruTorrent) password, if you also need to change your Linux password, use your Linux `passwd` command. 
 
 To use it, you'll need to provide those 3 arguments:
 
