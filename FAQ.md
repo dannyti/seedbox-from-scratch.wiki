@@ -130,3 +130,45 @@ Example:
 ```
 changePassword lefteris mypassw0rd rutorrent
 ```
+
+### 17. In which Operating Systems can I run this script?
+
+You can run this script on Debian based distributions, here is a list of some tested
+
+<table border="1px" cellpadding="5">
+    <tr>
+        <td><b>Debian 6.x</b></td>
+        <td>YES</td>
+        <td>Exaustively tested</td>
+    </tr>
+    <tr>
+        <td>Debian 7.x</td>
+        <td>NO</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Ubuntu 10.04</td>
+        <td>NO</td>
+        <td>Installation is broken</td>
+    </tr>
+    <tr>
+        <td>Ubuntu 11.04</td>
+        <td>NO</td>
+        <td>Might work, but you may see some glitches</td>
+    </tr>
+    <tr>
+        <td><b>Ubuntu 11.10</b></td>
+        <td>YES</td>
+        <td>Tested</td>
+    </tr>
+    <tr>
+        <td><b>Ubuntu 12.04</b></td>
+        <td>YES</td>
+        <td>Exaustively tested</td>
+    </tr>
+    <tr>
+        <td>Ubuntu 12.10</td>
+        <td>NO</td>
+        <td>Will work, but you'll have some glitches</td>
+    </tr>
+</table>
