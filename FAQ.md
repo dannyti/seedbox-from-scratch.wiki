@@ -128,11 +128,10 @@ To use it, you'll need to provide those 3 arguments:
 Example:
 
 ```
-changeUserPassword lefteris mypassw0rd rutorrent
+changeUserPassword notos mypassw0rd rutorrent
 ```
 
 ### 17. In which Operating Systems can I run this script?
-
 You can run this script on Debian based distributions, here is a list of some tested
 
 <table border="1px" cellpadding="5">
@@ -172,3 +171,45 @@ You can run this script on Debian based distributions, here is a list of some te
         <td>Will work, but you'll have some glitches</td>
     </tr>
 </table>
+
+### 18. ruTorrent interface is giving me this error "No connection to rTorrent. Check if it is really running. Check $scgi_port and $scgi_host settings in config.php and scgi_port in rTorrent configuration file.", what can I do to solve it?
+In this case we have two main possibilities:
+
+a) **rTorrent is not running**, check running this at your SSH prompt:
+```
+ps aux | grep rtorrent | grep -v grep
+```
+
+and you should see something like that:
+```
+notos 26857  0.0  0.0  26492  1352 ?        Ss   Mar08   0:48 SCREEN -d -m -S rtorrent rtorrent
+notos 26859  3.7 11.5 470820 233660 pts/0   Ssl+ Mar08 858:24 rtorrent
+```
+
+If your rTorrent is not running then you'll have to look deeper in the problem, something really wrong might have happened during install.
+
+b) **rTorrent port is not configured as it should**. In this case you can try two different things to solve it:
+
+**FIRST METHOD**
+
+1. Find the value for your **scgi** port at:
+`http://xxxxxxxxx.kimsufi.com/seedboxInfo.php`
+
+2. Edit config.php using nano:
+nano /var/www/rutorrent/conf/users/<username>/config.php
+
+3. Change the value for the line "$scgi_port" to what you found at seedboxinfo.php
+
+4. Hit CTRL+F5 on your browser to completely reload your page
+
+
+**SECOND METHOD**
+
+Follow all steps from first method, but:
+
+2. Edit config.php using nano: 
+nano /var/www/rutorrent/conf/config.php
+
+
+
+
