@@ -196,7 +196,9 @@ b) **rTorrent port is not configured as it should**. In this case you can try tw
 `http://xxxxxxxxx.kimsufi.com/seedboxInfo.php`
 
 2. Edit config.php using nano:
-nano /var/www/rutorrent/conf/users/<username>/config.php
+```
+sudo nano /var/www/rutorrent/conf/users/<username>/config.php
+```
 
 3. Change the value for the line "$scgi_port" to what you found at seedboxinfo.php
 
@@ -208,7 +210,9 @@ nano /var/www/rutorrent/conf/users/<username>/config.php
 Follow all steps from first method, but:
 
 2. Edit config.php using nano: 
-nano /var/www/rutorrent/conf/config.php
+```
+sudo nano /var/www/rutorrent/conf/config.php
+```
 
 
 ### 19. SFTP is too slow here, How do I disable SSL from vsftpd?
