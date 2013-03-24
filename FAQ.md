@@ -186,7 +186,7 @@ notos 26857  0.0  0.0  26492  1352 ?        Ss   Mar08   0:48 SCREEN -d -m -S rt
 notos 26859  3.7 11.5 470820 233660 pts/0   Ssl+ Mar08 858:24 rtorrent
 ```
 
-If your rTorrent is not running then you'll have to look deeper in the problem, something really wrong might have happened during install.
+If your rTorrent is not running then you'll have to look deeper in the problem, something really wrong might have happened during
 
 b) **rTorrent port is not configured as it should**. In this case you can try two different things to solve it:
 
@@ -211,5 +211,64 @@ Follow all steps from first method, but:
 nano /var/www/rutorrent/conf/config.php
 
 
+### 19. SFTP is too slow here, How do I disable SSL from vsftpd?
+
+You cannot disable SSL from SFTP, because it's not really using FTP protocol, but SSH protocol, wich is always secure and, yes, might be slow.
+
+What you can do instead is to configure your client to connect using FTP+SSL, also secure, but faster, because it uses FTP protocol with encryption.
+
+Here's a table to show you better the differences between them:
+
+<table border="1px" cellpadding="5">
+    <tr>
+        <td><b>Service</b></td>
+        <td><b>Protocol</b></td>
+        <td><b>Secure</b></td>
+        <td><b>Script default port</b></td>
+        <td><b>Worldwide default port</b></td>
+    </tr>
+    <tr>
+        <td>SFTP</td>
+        <td>SSH</td>
+        <td>YES</td>
+        <td>21976</td>
+        <td>22</td>
+    </tr>
+    <tr>
+        <td>FTP+SSL</td>
+        <td>FTP</td>
+        <td>YES</td>
+        <td>21201</td>
+        <td>21</td>
+    </tr>
+    <tr>
+        <td>FTP</td>
+        <td>FTP</td>
+        <td>NO</td>
+        <td>21201</td>
+        <td>21</td>
+    </tr>
+</table>
+
+### 20. I don't care about security, so how do I disable SSL on vsftpd?
+
+1. Edit vsftpd configuration file:
+```
+sudo nano /etc/vsftpd.conf
+```
+
+2. Add to it those 2 lines: 
+```
+force_local_data_ssl = NO
+force_local_logins_ssl = NO
+```
+
+3. Save and exit
+
+
+4. Restart vsftpd service 
+```
+sudo service vsftpd restart
+```
 
 
