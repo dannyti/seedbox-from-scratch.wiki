@@ -128,7 +128,7 @@ To use it, you'll need to provide those 3 arguments:
 Example:
 
 ```
-changePassword lefteris mypassw0rd rutorrent
+changeUserPassword lefteris mypassw0rd rutorrent
 ```
 
 ### 17. In which Operating Systems can I run this script?
