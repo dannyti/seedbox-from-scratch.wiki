@@ -288,4 +288,4 @@ And set a new minimum global interval:
 $minInterval = 1;
 ```
 
-Then you can configure your a lower interval on your ruTorrent interface.
+Save, exit and then you'll be able to configure a lower interval on your ruTorrent interface.
