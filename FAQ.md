@@ -275,4 +275,17 @@ force_local_logins_ssl = NO
 sudo service vsftpd restart
 ```
 
+### 20. How do I decrease RSS plugin interval update from 30 minutes? 
 
+Edit the RSS plugin configuration file
+```
+sudo nano /var/www/rutorrent/plugins/rss/conf.php
+
+```
+
+And set a new minimum global interval:
+```
+$minInterval = 1;
+```
+
+Then you can configure your a lower interval on your ruTorrent interface.
