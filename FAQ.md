@@ -289,3 +289,9 @@ $minInterval = 1;
 ```
 
 Save, exit and then you'll be able to configure a lower interval on your ruTorrent interface.
+
+### 21. My FTP client is saying 'ECONNREFUSED - Connection refused by server', what can I do to solve this?
+A lot of things can cause this, but mainly you have to be sure that:
+1. You are using the right port (default is 21201) to connect to your FTP server.
+2. You must enable SSL (Auth TLS explicit) in your FTP client. By default all comunications on vsftpd are encrypted. Also read FAQs 3, 19 and 20.
+
