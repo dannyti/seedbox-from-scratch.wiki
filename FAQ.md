@@ -310,4 +310,18 @@ But... there are some ways of doing this:
 
 3.  Use sudo to run the script: `sudo bash seedbox-from-scratch.sh`
 
+### 24. How can I use FTP to make changes to /var/www/rutorrent files?
+First, put yourself in the www-data group:
+```
+sudo usermod lefteris -G www-data
+```
 
+And then, using SSH, give write access to group to all dirs you need to write to
+```
+sudo chmod g+w -R /var/www/rutorrent
+```
+
+For some dirs you might also need to change group, sometimes they are still on root (this is not mandatory unless you have problems to access):
+```
+sudo chown :www-data /var/www/rutorrent/plugins
+```
