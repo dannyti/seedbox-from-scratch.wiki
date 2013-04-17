@@ -325,3 +325,18 @@ For some dirs you might also need to change group, sometimes they are still on r
 ```
 sudo chown :www-data /var/www/rutorrent/plugins
 ```
+
+### 25. How do I change rTorrent connection ports so I can use more than one port?
+
+You should be able to do this via ruTorrent, but if it's not working you can simply teak your .rtorrent.tc file and restart rTorrent:
+```
+nano /home/<username>/.rtorrent.rc
+```
+Locate those lines, change them, save and close the file:
+```
+port_range = 51103-51103
+```
+Then you just have to restart rTorrent:
+```
+/home/<username>/restartSeedbox
+```
