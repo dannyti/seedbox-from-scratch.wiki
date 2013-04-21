@@ -340,3 +340,22 @@ Then you just have to restart rTorrent:
 ```
 /home/<username>/restartSeedbox
 ```
+
+### 26. How do I add or remove root access (sudo) to my users?
+Assuming that you are sharing your box, I think that you should share secondary accounts with your friends, never your main account, but this is up to you.
+
+To add or remove people from **sudo**ers (sudo is the thing that make people become root), you'll need those commands:
+
+For Debian
+```
+sudo addgroup <username> sudo
+sudo delgroup <username> sudo
+```
+
+For Ubuntu
+```
+sudo addgroup <username> admin
+sudo delgroup <username> admin
+```
+
+**BE CAREFUL**, if you remove everybody from sudoers, you'll loose access to your root account, that's why I think you may **NEVER** execute any of those commands on your main account.
