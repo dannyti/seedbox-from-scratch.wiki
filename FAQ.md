@@ -195,7 +195,7 @@ b) **rTorrent port is not configured as it should**. In this case you can try tw
 1. Find the value for your **scgi** port at:
 `http://xxxxxxxxx.kimsufi.com/seedboxInfo.php`
 
-2. Edit config.php using nano:
+2. Edit this config.php using nano:
 ```
 sudo nano /var/www/rutorrent/conf/users/<username>/config.php
 ```
@@ -209,7 +209,7 @@ sudo nano /var/www/rutorrent/conf/users/<username>/config.php
 
 Follow all steps from first method, but:
 
-2. Edit config.php using nano: 
+2. Edit this config.php using nano (**note that his is a different file!**): 
 ```
 sudo nano /var/www/rutorrent/conf/config.php
 ```
