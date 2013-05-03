@@ -209,11 +209,11 @@ sudo nano /var/www/rutorrent/conf/users/<username>/config.php
 
 Follow all steps from first method, but:
 
-2. Edit this config.php using nano (**note that his is a different file!**): 
+2. Edit this config.php using nano: 
 ```
 sudo nano /var/www/rutorrent/conf/config.php
 ```
-
+**note that his is a completely different file!**
 
 ### 19. SFTP is too slow here, How do I disable SSL from vsftpd?
 
