@@ -36,6 +36,8 @@ client1.key
 installOpenVPN
 ```
 3.  Download VPN client files again and check if all files are present.
+4.  If you are trying this inside an OpenVZ container then make sure host's `tun` device is accessible by the container (see [VPN via the TUN/TAP device](https://openvz.org/VPN_via_the_TUN/TAP_device)).
+5.  If you can connect to VPN but cannot access Internet then there is most probably a problem with the iptables rules. Try enabling all necessary iptables modules and reinstalling OpenVPN via the script (see [Enabling Iptables Modules for a VPS](http://www.webhostrepo.com/blog/enable-iptables-modules-for-a-vps) if you are running this inside a virtualized environment)
 
 ### 8. How do I upgrade or downgrade my rTorrent?
 Use the internal command `installRTorrent <rTorrent version>`. Examples:
