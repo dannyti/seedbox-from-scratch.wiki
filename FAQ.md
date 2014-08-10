@@ -113,6 +113,16 @@ To
 PermitRootLogin yes
 ```
 
+And
+Change
+```
+AllowGroups sshdusers
+```
+To
+```
+AllowGroups sshdusers root
+```
+
 ### 15. Can I upgrade packages on my new box?
 Every time you hit "apt-get upgrade" or do a Webmin upgrade on this box you're risking breaking the hell out of it. Sabnzbd just looks like being installed using apt-get, but it is not, to make it work automatically it was installed manually. vsftpd has serious issues in its newer version, so I'm using an old one, installed from an old Ubuntu package. 
 
